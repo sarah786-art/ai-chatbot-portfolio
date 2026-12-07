@@ -9,376 +9,72 @@
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="Sterling Estates — Live Chat | Beacon Automation"/>
 <meta property="og:description" content="A live, working AI chatbot (Real Estate Qualifier · Luxury Property Advisor) built on n8n. Open and talk to the real bot."/>
+<link rel="canonical" href="https://sarah786-art.github.io/ai-chatbot-portfolio/sterling-estates.html"/>
+<meta property="og:url" content="https://sarah786-art.github.io/ai-chatbot-portfolio/sterling-estates.html"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1A2E'/%3E%3Cpath d='M32 13 L51 32 L32 51 L13 32 Z' fill='none' stroke='%235EEAD4' stroke-width='5'/%3E%3C/svg%3E"/>
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1A2E'/%3E%3Cpath d='M32 13 L51 32 L32 51 L13 32 Z' fill='none' stroke='%235EEAD4' stroke-width='5'/%3E%3C/svg%3E"/>
 <title>Sterling Estates — Live Chat | Beacon Automation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://beaconfrontdeskteam.app.n8n.cloud" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
 <style>
-:root{
-  --bg:#F7F5F0; --bg2:#FFFFFF; --ink:#0F1A2E; --ink2:#475569; --line:#E6E1D8;
-  --accent:#0F766E; --accent2:#C9A86A; --card:#FFFFFF;
-}
-@media(prefers-color-scheme:dark){
-  :root{ --bg:#0B0F19; --bg2:#111827; --ink:#F1F5F9; --ink2:#94A3B8; --line:#1E293B; --card:#111827; }
-}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit}
-button,input{font:inherit;min-height:44px}
-.mono{font-family:"JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;font-size:11px;font-weight:600}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-/* NAV */
-.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px}
-.logo-mark{width:36px;height:36px;background:#0F1A2E;color:#fff;display:grid;place-items:center;border-radius:9px;font-size:18px}
-@media(prefers-color-scheme:dark){.logo-mark{background:#C9A86A;color:#111}}
-.nav-links{display:none;gap:28px;font-size:14px;font-weight:600;color:var(--ink2)}
-@media(min-width:800px){.nav-links{display:flex}}
-.nav-cta{background:#0F1A2E;color:#fff;padding:10px 18px;border-radius:100px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap;flex-shrink:0}
-@media(max-width:640px){.nav-cta{padding:9px 13px;font-size:13px}.logo{font-size:16px;gap:8px}.logo span.hide-m{display:none}}
-@media(prefers-color-scheme:dark){.nav-cta{background:#fff;color:#0F1A2E}}
-/* HERO */
-.hero{padding:56px 0 36px;background:var(--bg)}
-.hero-grid{display:grid;gap:32px}
-@media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:end}}
-.hero h1{font-size:clamp(38px,6vw,64px);line-height:.95;letter-spacing:-.04em;margin:14px 0 16px;font-weight:800}
-.hero h1 em{font-family:"Playfair Display",serif;font-weight:600;letter-spacing:-.02em}
-.hero p.lead{font-size:18px;color:var(--ink2);max-width:560px;margin:0}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.btn{padding:13px 22px;border-radius:100px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg2)}
-.btn-dark{background:#0F766E;color:#fff;border-color:#0F766E}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.stat{background:var(--card);padding:20px}
-.stat b{font-size:28px;letter-spacing:-.03em;display:block;line-height:1}
-.stat span{font-size:13px;color:var(--ink2);font-weight:600}
-.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.pill{font-size:12px;font-weight:700;padding:7px 12px;border:1px solid var(--line);border-radius:100px;background:var(--bg2)}
-/* INDEX GRID */
-.section{padding:56px 0}
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px;flex-wrap:wrap}
-.sec-head h2{font-size:32px;letter-spacing:-.03em;line-height:1;margin:8px 0 0}
-.index-grid{display:grid;gap:14px}
-@media(min-width:700px){.index-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1000px){.index-grid{grid-template-columns:repeat(3,1fr)}}
-.index-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:14px}
-.index-card:hover{border-color:#0F766E}
-.ic-top{display:flex;justify-content:space-between;align-items:start}
-.ic-num{font-family:"JetBrains Mono",monospace;font-size:12px;opacity:.6}
-.ic-icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:24px}
-.index-card h3{margin:0;font-size:18px;letter-spacing:-.02em;line-height:1.2}
-.index-card p{margin:0;color:var(--ink2);font-size:14px}
-.ic-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
-.ic-tags span{font-size:11px;font-weight:700;padding:5px 8px;border-radius:100px;background:var(--bg)}
-/* SHOWCASE */
-.showcase{border-top:1px solid var(--line)}
-.case{display:grid;gap:28px;padding:48px 0;border-bottom:1px solid var(--line)}
-@media(min-width:960px){.case{grid-template-columns:1fr 420px;gap:48px;align-items:start} .case.reverse{grid-template-columns:420px 1fr} .case.reverse .case-info{order:2} .case.reverse .demo-wrap{order:1}}
-.case-info h2{font-size:30px;letter-spacing:-.03em;line-height:1.05;margin:10px 0 12px}
-.case-info>p{color:var(--ink2);font-size:16px;margin:0 0 20px}
-.tagline{display:inline-flex;padding:6px 10px;border-radius:100px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.feats{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:10px}
-.feats li{display:flex;gap:10px;font-size:14.5px;font-weight:600}
-.feats li::before{content:"✓";width:24px;height:24px;flex-shrink:0;border-radius:50%;background:#ECFDF5;color:#047857;display:grid;place-items:center;font-size:13px}
-.workflow{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.workflow h3{margin:0 0 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
-.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px;font-weight:700}
-.flow span{background:var(--bg);border:1px solid var(--line);padding:6px 9px;border-radius:8px}
-.flow i{font-style:normal;opacity:.4}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.metric{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.metric b{font-size:20px;display:block;line-height:1}
-.metric span{font-size:12px;color:var(--ink2);font-weight:600}
-/* CHAT DEMOS - BASE */
-.demo-wrap{position:sticky;top:84px}
-.demo-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.demo-label span{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
-.live-dot{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#059669}
-.live-dot::before{content:"";width:8px;height:8px;background:#10B981;border-radius:50%;box-shadow:0 0 0 4px #10B98122}
-.chat{border-radius:22px;overflow:hidden;border:1px solid #00000014;box-shadow:0 20px 40px rgba(0,0,0,.12);display:flex;flex-direction:column;height:auto;background:#fff;color:#111}
-.chat-head{padding:14px 16px;display:flex;align-items:center;gap:12px}
-.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:20px;flex-shrink:0}
-.chat-head h3{margin:0;font-size:15px;line-height:1.2}
-.chat-head p{margin:0;font-size:12px;opacity:.75}
-.chat-body{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
-.msg{max-width:82%;padding:10px 13px;border-radius:16px;font-size:14px;line-height:1.5;white-space:pre-wrap}
-.msg.bot{align-self:flex-start}
-.msg.user{align-self:flex-end}
-.msg small{display:block;font-size:10px;opacity:.6;margin-top:4px;text-align:right}
-/* THEME 1 WhatsApp */
-.t-wa .chat-head{background:#075E54;color:#fff} .t-wa .avatar{background:#25D366}
-.t-wa .chat-body{background:#ECE5DD;background-image:radial-gradient(#00000008 1px,transparent 1px);background-size:18px 18px}
-.t-wa .msg.bot{background:#fff;border-top-left-radius:4px} .t-wa .msg.user{background:#DCF8C6;border-top-right-radius:4px}
-/* THEME 2 Ecommerce */
-.t-shop{border-radius:24px} .t-shop .chat-head{background:#FF4D24;color:#fff} .t-shop .avatar{background:#fff}
-.t-shop .chat-body{background:#FFF7ED} .t-shop .msg.bot{background:#fff;border:1px solid #FFEDD5;border-bottom-left-radius:4px}
-.t-shop .msg.user{background:#FF4D24;color:#fff;border-bottom-right-radius:4px}
-/* THEME 3 Health */
-.t-health .chat-head{background:#fff;border-bottom:1px solid #DBEAFE;color:#1E3A5F} .t-health .avatar{background:#DBEAFE}
-.t-health .chat-body{background:#F0F7FF} .t-health .msg.bot{background:#fff;border-radius:18px;border:1px solid #DBEAFE}
-.t-health .msg.user{background:#2563EB;color:#fff}
-/* THEME 4 Real Estate DARK LUXURY */
-.t-estate .chat-head{background:#0F172A;color:#FDE68A} .t-estate .avatar{background:#C9A86A}
-.t-estate .chat-body{background:#0F172A} .t-estate .msg.bot{background:#1E293B;color:#E2E8F0;border:1px solid #334155}
-.t-estate .msg.user{background:#C9A86A;color:#111827}
-/* THEME 5 Hotel */
-.t-hotel .chat-head{background:#1C1917;color:#E7C9A9;font-family:"Playfair Display",serif} .t-hotel .avatar{background:#292524;border:1px solid #C9A86A}
-.t-hotel .chat-body{background:#FDF8F0;font-family:Georgia,serif} .t-hotel .msg.bot{background:#fff;border:1px solid #E7DDD0;border-radius:4px 16px 16px 16px}
-.t-hotel .msg.user{background:#1C1917;color:#FDE68A}
-/* THEME 6 SaaS DARK TECH */
-.t-saas .chat-head{background:#020617;color:#22D3EE;font-family:"JetBrains Mono",monospace} .t-saas .avatar{background:#0F172A;border:1px solid #22D3EE}
-.t-saas .chat-body{background:#020617;font-family:"JetBrains Mono",monospace;font-size:13px} .t-saas .msg.bot{background:#0F172A;color:#E2E8F0;border:1px solid #1E293B;border-radius:8px}
-.t-saas .msg.bot .msg{font-family:inherit} .t-saas .msg.user{background:#0891B2;color:#fff;border-radius:8px}
-/* THEME 7 Finance */
-.t-fin .chat-head{background:#0B2C4A;color:#fff} .t-fin .avatar{background:#0F766E}
-.t-fin .chat-body{background:#F8FAFC} .t-fin .msg.bot{background:#fff;border-left:3px solid #0F766E;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.t-fin .msg.user{background:#0B2C4A;color:#fff;border-radius:8px}
-/* TABLE */
-.compare{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--card)}
-.compare-row{display:grid;grid-template-columns:1.2fr 1fr 1fr;padding:14px 16px;border-bottom:1px solid var(--line);gap:12px;font-size:14px}
-.compare-row:last-child{border:0} .compare-row.head{font-weight:800;background:var(--bg);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-@media(max-width:640px){.compare-row{grid-template-columns:1fr} .compare-row.head{display:none}}
-/* ARCH + PRICING */
-.arch{display:grid;gap:12px}
-@media(min-width:800px){.arch{grid-template-columns:repeat(5,1fr)}}
-.arch-step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
-.arch-step b{display:block;margin:8px 0 4px} .arch-step p{margin:0;font-size:13px;color:var(--ink2)}
-.pricing{display:grid;gap:14px}
-@media(min-width:800px){.pricing{grid-template-columns:repeat(3,1fr)}}
-.price-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.price-card.featured{border:2px solid #0F766E;position:relative}
-.price-card h3{margin:0} .price{font-size:36px;font-weight:800;letter-spacing:-.03em;margin:10px 0}
-.price-card ul{padding-left:18px;color:var(--ink2);font-size:14px;line-height:1.9}
-footer{padding:40px 0 60px;border-top:1px solid var(--line);text-align:center;color:var(--ink2);font-size:14px}
-.cta-box{background:#0F1A2E;color:#fff;border-radius:20px;padding:32px;text-align:left;display:grid;gap:20px}
-@media(min-width:800px){.cta-box{grid-template-columns:1.4fr .6fr;align-items:center}}
-.cta-box h2{color:#fff;margin:0;font-size:28px;letter-spacing:-.02em;line-height:1.1}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-/* ============ BESPOKE DESIGN LAYER — hand-crafted finish ============ */
-body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 ::selection{background:#0F766E;color:#fff}
-/* Nav — fine hairline + soft lift */
-.nav{box-shadow:0 1px 0 rgba(15,26,46,.02),0 8px 24px -18px rgba(15,26,46,.25)}
-.logo-mark{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 4px 10px -4px rgba(15,26,46,.5)}
-.nav-cta{box-shadow:0 6px 14px -8px rgba(15,26,46,.55);transition:transform .18s ease,box-shadow .18s ease}
-.nav-cta:hover{transform:translateY(-1px)}
-.nav-links a{text-decoration:none;position:relative;padding:4px 0}
-.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:#0F766E;transition:width .2s ease}
-.nav-links a:hover::after{width:100%}
-/* Hero — paper-grain backdrop, editorial type */
-.hero{background-image:radial-gradient(rgba(15,118,110,.055) 1px,transparent 1.4px),radial-gradient(rgba(201,168,106,.05) 1px,transparent 1.4px);background-size:26px 26px,26px 26px;background-position:0 0,13px 13px}
-.hero h1{text-wrap:balance}
-.hero h1 em{font-style:italic;color:#0F766E}
-.btn{box-shadow:0 2px 6px -3px rgba(15,26,46,.25);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
-.btn:hover{transform:translateY(-1px);box-shadow:0 8px 16px -8px rgba(15,26,46,.35)}
-.btn-dark{box-shadow:0 8px 18px -8px rgba(15,118,110,.7)}
-.pill{box-shadow:0 1px 3px -1px rgba(15,26,46,.12);letter-spacing:.01em}
-.stats{box-shadow:0 18px 34px -22px rgba(15,26,46,.35);border-radius:18px}
-.stat{position:relative;padding:22px 20px}
-.stat::before{content:"";position:absolute;top:0;left:20px;right:20px;height:3px;border-radius:0 0 4px 4px;background:#0F766E;opacity:.85}
-.stat:nth-child(2)::before{background:#C9A86A}.stat:nth-child(3)::before{background:#2563EB}.stat:nth-child(4)::before{background:#FF4D24}
-.stat b{font-variant-numeric:tabular-nums}
-/* Section heads */
-.sec-head h2{text-wrap:balance}
-.mono{letter-spacing:.14em}
-/* Index cards — each carries its own bot's accent, like separate studio work */
-.index-card{position:relative;overflow:hidden;box-shadow:0 3px 10px -6px rgba(15,26,46,.18);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
-.index-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:#128C7E}
-.index-card:nth-child(2)::before{background:#FF4D24}.index-card:nth-child(3)::before{background:#2563EB}
-.index-card:nth-child(4)::before{background:#B08D4F}.index-card:nth-child(5)::before{background:#8A6D3B}
-.index-card:nth-child(6)::before{background:#0891B2}.index-card:nth-child(7)::before{background:#0F766E}
-.index-card:nth-child(8)::before{background:transparent}
-.index-card:hover{transform:translateY(-3px);box-shadow:0 16px 28px -16px rgba(15,26,46,.35)}
-.ic-icon{box-shadow:inset 0 0 0 1px rgba(15,26,46,.06),0 4px 8px -4px rgba(15,26,46,.25)}
-.ic-tags span{box-shadow:inset 0 0 0 1px var(--line)}
-/* Case studies — crafted editorial blocks */
-.case{padding:56px 0}
-.case-info h2{text-wrap:balance}
-.tagline{box-shadow:0 3px 8px -4px rgba(15,26,46,.3);letter-spacing:.09em}
-.feats li::before{box-shadow:inset 0 0 0 1px #A7F3D0}
-.workflow{box-shadow:0 10px 22px -16px rgba(15,26,46,.28);background:linear-gradient(180deg,var(--card),color-mix(in srgb,var(--card) 92%,var(--bg)))}
-.workflow h3{display:flex;align-items:center;gap:8px}
-.workflow h3::after{content:"";flex:1;height:1px;background:var(--line)}
-.flow span{box-shadow:0 2px 5px -3px rgba(15,26,46,.3);font-variant-numeric:tabular-nums}
-.metric{box-shadow:0 6px 14px -10px rgba(15,26,46,.25);border-top:3px solid var(--line)}
-.metric b{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-/* Demo labels + live pulse */
-.demo-label span:first-child{color:var(--ink2)}
-.live-dot::before{animation:pulseDot 2.2s ease-in-out infinite}
-@keyframes pulseDot{0%,100%{box-shadow:0 0 0 3px #10B98122}50%{box-shadow:0 0 0 6px #10B98111}}
-/* Chat frames — layered, product-grade */
-.chat{box-shadow:0 30px 50px -18px rgba(15,26,46,.35),0 4px 12px -4px rgba(15,26,46,.18),inset 0 0 0 1px rgba(255,255,255,.35)}
-.chat-body{scrollbar-width:thin;scrollbar-color:rgba(100,116,139,.45) transparent}
-.chat-body::-webkit-scrollbar{width:5px}
-.chat-body::-webkit-scrollbar-thumb{background:rgba(100,116,139,.4);border-radius:99px}
-.msg{box-shadow:0 2px 5px -2px rgba(15,26,46,.18)}
-.msg small{font-variant-numeric:tabular-nums;letter-spacing:.03em;font-weight:600}
-/* 01 · WhatsApp — faithful messenger finish */
-.t-wa{border-radius:20px}
-.t-wa .chat-head{box-shadow:0 2px 8px -2px rgba(7,94,84,.55);padding:12px 16px}
-.t-wa .avatar{box-shadow:0 0 0 2px rgba(255,255,255,.85),0 3px 6px -2px rgba(0,0,0,.4)}
-.t-wa .chat-body{background-color:#E7DFD3;background-image:radial-gradient(rgba(87,74,52,.10) 1px,transparent 1.3px),radial-gradient(rgba(87,74,52,.06) 1px,transparent 1.3px);background-size:22px 22px,22px 22px;background-position:0 0,11px 11px}
-.t-wa .msg{box-shadow:0 1px 2px rgba(11,20,26,.16)}
-.t-wa .msg.bot{border-radius:2px 10px 10px 10px}
-.t-wa .msg.user{border-radius:10px 2px 10px 10px;background:#D9FDD3}
-/* 02 · Stride store — bold retail, chunky and bright */
-.t-shop{border-radius:26px}
-.t-shop .chat-head{border-bottom:4px solid #D63A17;box-shadow:0 6px 14px -8px rgba(255,77,36,.7)}
-.t-shop .avatar{box-shadow:0 0 0 3px #fff,0 0 0 5px rgba(255,255,255,.35)}
-.t-shop .chat-body{background-color:#FFF6EC;background-image:repeating-linear-gradient(-45deg,rgba(255,77,36,.035) 0 10px,transparent 10px 20px)}
-.t-shop .msg.bot{border-radius:18px 18px 18px 6px;box-shadow:0 4px 10px -6px rgba(154,52,18,.35)}
-.t-shop .msg.user{border-radius:18px 18px 6px 18px;box-shadow:0 4px 10px -6px rgba(255,77,36,.6)}
-/* 03 · CarePoint — clinical calm, crisp whites */
-.t-health{border-radius:18px}
-.t-health .chat-head{border-bottom:2px solid #2563EB;box-shadow:0 4px 12px -8px rgba(37,99,235,.5);padding:13px 16px}
-.t-health .avatar{box-shadow:0 0 0 2px #BFDBFE,0 3px 6px -3px rgba(37,99,235,.5);color:#1D4ED8;font-weight:800}
-.t-health .chat-body{background-color:#F2F8FF;background-image:radial-gradient(rgba(37,99,235,.06) 1px,transparent 1.3px);background-size:20px 20px}
-.t-health .msg.bot{box-shadow:0 4px 10px -6px rgba(30,58,95,.25);border-radius:16px 16px 16px 6px}
-.t-health .msg.user{border-radius:16px 16px 6px 16px;box-shadow:0 4px 10px -6px rgba(37,99,235,.55)}
-/* 04 · Sterling Estates — dark luxury, gold hairlines */
-.t-estate{border-radius:14px;border:1px solid #3A3520;box-shadow:0 30px 50px -18px rgba(2,6,17,.75),0 0 0 1px rgba(201,168,106,.25)}
-.t-estate .chat-head{border-bottom:1px solid rgba(201,168,106,.55);background:#0B1120;letter-spacing:.02em}
-.t-estate .avatar{box-shadow:0 0 0 1px #E9CE8C,0 0 0 3px rgba(201,168,106,.3);color:#111827}
-.t-estate .chat-body{background:#0D1526;background-image:radial-gradient(ellipse 90% 55% at 50% -10%,rgba(201,168,106,.13),transparent 60%)}
-.t-estate .msg{font-family:Georgia,'Times New Roman',serif;font-size:14.5px}
-.t-estate .msg.bot{border-radius:3px 14px 14px 14px;box-shadow:0 6px 14px -8px rgba(0,0,0,.7)}
-.t-estate .msg.user{border-radius:14px 3px 14px 14px;box-shadow:0 6px 14px -8px rgba(201,168,106,.55)}
-/* 05 · The Aurelia — ivory elegance, serif poise */
-.t-hotel{border-radius:10px;box-shadow:0 30px 50px -20px rgba(28,25,23,.5),0 0 0 1px rgba(201,168,106,.35)}
-.t-hotel .chat-head{border-bottom:1px solid rgba(201,168,106,.6);background:#211D1A}
-.t-hotel .avatar{box-shadow:0 0 0 1px rgba(231,201,169,.4)}
-.t-hotel .chat-body{background-color:#FAF5EC;background-image:radial-gradient(rgba(169,138,91,.09) 1px,transparent 1.4px),radial-gradient(rgba(169,138,91,.05) 1px,transparent 1.4px);background-size:24px 24px,24px 24px;background-position:0 0,12px 12px}
-.t-hotel .msg.bot{box-shadow:0 5px 12px -7px rgba(120,83,20,.35);border-radius:2px 14px 14px 14px}
-.t-hotel .msg.user{border-radius:14px 2px 14px 14px;box-shadow:0 5px 12px -7px rgba(28,25,23,.55)}
-/* 06 · Nexa — terminal-grade dark tech */
-.t-saas{border-radius:10px;box-shadow:0 30px 50px -18px rgba(2,6,23,.85),0 0 0 1px rgba(34,211,238,.22)}
-.t-saas .chat-head{border-bottom:1px solid rgba(34,211,238,.4);background:#010409}
-.t-saas .avatar{box-shadow:0 0 0 1px rgba(34,211,238,.5),0 0 12px -2px rgba(34,211,238,.5)}
-.t-saas .chat-body{background:#020617;background-image:linear-gradient(rgba(34,211,238,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.045) 1px,transparent 1px);background-size:26px 26px}
-.t-saas .msg.bot{border-left:3px solid #22D3EE;border-radius:4px 8px 8px 4px;box-shadow:0 6px 14px -8px rgba(0,0,0,.8)}
-.t-saas .msg.user{border-radius:8px 4px 4px 8px}
-/* 07 · NorthPeak — boardroom navy, measured and square */
-.t-fin{border-radius:12px}
-.t-fin .chat-head{border-bottom:3px solid #0F766E;box-shadow:0 6px 14px -8px rgba(11,44,74,.7)}
-.t-fin .avatar{box-shadow:0 0 0 2px rgba(255,255,255,.8),0 3px 6px -2px rgba(0,0,0,.4)}
-.t-fin .chat-body{background-color:#F6F9FB;background-image:linear-gradient(rgba(11,44,74,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(11,44,74,.045) 1px,transparent 1px);background-size:28px 28px}
-.t-fin .msg.bot{border-radius:4px 10px 10px 10px;box-shadow:0 5px 12px -7px rgba(11,44,74,.35)}
-.t-fin .msg.user{border-radius:10px 4px 10px 10px;box-shadow:0 5px 12px -7px rgba(11,44,74,.5)}
-/* Compare / architecture / pricing — finished surfaces */
-.compare{box-shadow:0 14px 26px -18px rgba(15,26,46,.3)}
-.compare-row{transition:background .15s ease}
-.compare-row:not(.head):hover{background:color-mix(in srgb,var(--bg) 65%,transparent)}
-.arch-step{box-shadow:0 8px 18px -12px rgba(15,26,46,.3);transition:transform .18s ease}
-.arch-step:hover{transform:translateY(-2px)}
-.price-card{box-shadow:0 12px 24px -16px rgba(15,26,46,.3)}
-.price-card.featured{box-shadow:0 20px 34px -16px rgba(15,118,110,.45)}
-.price{font-variant-numeric:tabular-nums}
-.cta-box{box-shadow:0 24px 40px -20px rgba(15,26,46,.6);background-image:radial-gradient(rgba(94,234,212,.07) 1px,transparent 1.4px);background-size:24px 24px}
-footer{letter-spacing:.01em}
-@media(prefers-reduced-motion:reduce){.live-dot::before{animation:none}.index-card,.arch-step,.btn,.nav-cta{transition:none}}
-/* LIVE BOT CTA — replaces the old in-page chat input */
-.chat-cta{padding:12px;background:#fff;border-top:1px solid rgba(15,26,46,.1)}
-.t-estate .chat-cta{background:#0F172A;border-top-color:#334155}
-.t-saas .chat-cta{background:#020617;border-top-color:#1E293B}
-.t-hotel .chat-cta{background:#FFFDF8}
-.t-wa .chat-cta{background:#F0EBE3}
-.live-btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 18px;border-radius:100px;background:#0F766E;color:#fff;font-weight:800;text-decoration:none;font-size:15.5px;letter-spacing:.01em;box-shadow:0 10px 20px -10px rgba(15,118,110,.75);transition:transform .18s ease,background .18s ease}
-.live-btn:hover{background:#0B5E57;transform:translateY(-1px)}
-.live-btn:focus-visible{outline:3px solid #0F766E;outline-offset:2px}
-.live-note{margin:8px 0 0;text-align:center;font-size:11.5px;font-weight:600;color:#64748B;font-family:"Plus Jakarta Sans",sans-serif}
-.t-estate .live-note,.t-saas .live-note{color:#94A3B8}
-/* ============ IN-SITE CHAT PAGES — one designed page per bot ============ */
-body.chat-mode>header,body.chat-mode>section,body.chat-mode>div.wrap,body.chat-mode>footer{display:none!important}
+:focus-visible{outline:3px solid #0F766E;outline-offset:2px}
+#chatView :focus-visible{outline-color:var(--cp-accent)}
+.skip-link{position:absolute;left:16px;top:-64px;z-index:100;background:var(--cp-head-bg);color:var(--cp-head-color);padding:10px 16px;border-radius:100px;font-weight:700;font-size:14px;text-decoration:none;transition:top .2s ease}
+.skip-link:focus{top:12px}
 #chatView[hidden]{display:none!important}
-#chatView{--cp-bg:#F7F5F0;--cp-ink:#0F1A2E;--cp-head-bg:#0F1A2E;--cp-head-color:#fff;--cp-accent:#0F766E;--cp-font:inherit;--cp-panel-bg:#FFFFFF;background:var(--cp-bg);color:var(--cp-ink)}
+#chatView{background:var(--cp-bg);color:var(--cp-ink)}
 .chat-page{min-height:100dvh;display:flex;flex-direction:column}
-.cp-wrap{width:100%;max-width:880px;margin:0 auto;padding:14px 16px 22px;display:flex;flex-direction:column;flex:1;min-height:0}
-.cp-top{padding:2px 0 12px}
+.cp-wrap{width:100%;max-width:880px;margin:0 auto;padding:14px 16px calc(22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;flex:1;min-height:0}
+.cp-top{padding:2px 0 12px;display:flex;justify-content:space-between;align-items:center;gap:4px 12px;flex-wrap:wrap}
 .cp-back{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14px;text-decoration:none;color:var(--cp-ink);opacity:.85;min-height:44px}
 .cp-back:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
+.cp-pager{display:inline-flex;gap:16px}
+.cp-pager a{font-weight:700;font-size:13.5px;text-decoration:none;opacity:.75;min-height:44px;display:inline-flex;align-items:center}
+.cp-pager a:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
 .cp-head{display:flex;align-items:center;gap:14px;background:var(--cp-head-bg);color:var(--cp-head-color);border-radius:16px;padding:16px 18px;box-shadow:0 16px 30px -18px rgba(15,26,46,.45),inset 0 0 0 1px rgba(128,128,128,.18)}
-.cp-avatar{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:23px;font-family:var(--cp-font);flex-shrink:0;background:color-mix(in srgb,var(--cp-accent) 18%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--cp-accent) 45%,transparent)}
+.cp-avatar{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:23px;font-family:var(--cp-font);flex-shrink:0;background:rgba(128,128,128,.18);background:color-mix(in srgb,var(--cp-accent) 18%,transparent);box-shadow:inset 0 0 0 1px rgba(128,128,128,.35);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--cp-accent) 45%,transparent)}
 .cp-head h1{margin:0;font-size:20px;line-height:1.15;letter-spacing:-.02em;font-family:var(--cp-font)}
 .cp-role{margin:3px 0 0;font-size:13.5px;font-weight:600;opacity:.85}
 .cp-online{margin:3px 0 0;font-size:12.5px;font-weight:700;display:flex;align-items:center;gap:7px}
 .cp-dot{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 3px rgba(34,197,94,.25);flex-shrink:0}
 .cp-frame{margin-top:14px;flex:1;min-height:430px;display:flex;flex-direction:column}
 .cp-panel{flex:1;min-height:430px;border-radius:18px;overflow:hidden;background:var(--cp-panel-bg);box-shadow:0 24px 44px -20px rgba(15,26,46,.35),0 0 0 1px rgba(15,26,46,.08);display:flex;flex-direction:column}
-.cp-live{flex:1;display:flex;flex-direction:column;min-height:430px;font-family:var(--cp-font)}
+.cp-live{flex:1;display:flex;flex-direction:column;min-height:430px;font-family:var(--cp-font);outline:none}
 .cp-live .n8n-chat{flex:1;display:flex;flex-direction:column}
 .cp-loading{margin:auto;padding:24px;text-align:center;font-size:14.5px;font-weight:600;color:var(--cp-ink);opacity:.7;font-family:var(--cp-font)}
-@media(max-width:640px){.cp-wrap{padding:10px 12px 16px}.cp-head{padding:14px;border-radius:14px}.cp-head h1{font-size:18px}.cp-frame{min-height:380px}.cp-panel{min-height:380px;border-radius:14px}.cp-live{min-height:380px}}
-/* ============ OVERALL FIX PASS — polish, a11y, mobile, conversion ============ */
-/* Anchored sections must not hide under the sticky nav */
-section[id],article[id]{scroll-margin-top:88px}
-/* Visible keyboard focus everywhere */
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.skip-link{position:absolute;left:16px;top:-64px;z-index:100;background:#0F1A2E;color:#fff;padding:10px 16px;border-radius:100px;font-weight:700;font-size:14px;text-decoration:none;transition:top .2s ease}
-.skip-link:focus{top:12px;color:#fff}
-/* Previews size to their content — no more tall empty boxes */
-.chat-body{min-height:128px}
-/* Each preview's live button wears its own bot's colours */
-.t-wa .live-btn{background:#00A884;box-shadow:0 10px 20px -10px rgba(0,168,132,.8)}
-.t-wa .live-btn:hover{background:#008F6F}
-.t-shop .live-btn{background:#FF4D24;box-shadow:0 10px 20px -10px rgba(255,77,36,.8)}
-.t-shop .live-btn:hover{background:#E03E1B}
-.t-health .live-btn{background:#2563EB;box-shadow:0 10px 20px -10px rgba(37,99,235,.8)}
-.t-health .live-btn:hover{background:#1D4ED8}
-.t-estate .live-btn{background:#C9A86A;color:#111827;box-shadow:0 10px 20px -10px rgba(201,168,106,.8)}
-.t-estate .live-btn:hover{background:#B8975A}
-.t-hotel .live-btn{background:#1C1917;color:#E7C9A9;box-shadow:0 10px 20px -10px rgba(28,25,23,.8)}
-.t-hotel .live-btn:hover{background:#000000}
-.t-saas .live-btn{background:#22D3EE;color:#020617;box-shadow:0 10px 20px -10px rgba(34,211,238,.7)}
-.t-saas .live-btn:hover{background:#67E8F9}
-/* Card numbers were too faint */
-.ic-num{opacity:.78}
-/* SVG icons in index cards + architecture steps */
-.ic-icon svg{width:26px;height:26px;display:block}
-.arch-ic{display:grid;place-items:center;color:#0F766E}
-.arch-ic svg{width:28px;height:28px;display:block}
-/* Pricing cards get a real order action */
-.order-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:18px;min-height:48px;padding:12px 18px;border-radius:100px;border:1.5px solid #0F1A2E;color:#0F1A2E;font-weight:800;text-decoration:none;font-size:14.5px;transition:transform .18s ease,background .18s ease,color .18s ease}
-.order-btn:hover{transform:translateY(-1px);background:#0F1A2E;color:#fff}
-.order-btn:focus-visible{outline-color:#0F1A2E}
-.price-card.featured .order-btn{background:#0F766E;border-color:#0F766E;color:#fff}
-.price-card.featured .order-btn:hover{background:#0B5E57}
-@media(prefers-color-scheme:dark){.order-btn{border-color:#E2E8F0;color:#F1F5F9}.order-btn:hover{background:#F1F5F9;color:#0F1A2E}.price-card.featured .order-btn:hover{background:#0B5E57;color:#fff}.custom-card{border-color:#334155!important}}
-/* Chat pages: the live n8n widget fills the panel under the branded header */
-#cpName:focus{outline:none}
-.cp-wrap{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
-/* Mobile: section links return as a second nav row instead of vanishing */
-@media(max-width:799px){
-  .nav-in{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:4px}
-  .nav-links{display:flex;order:3;width:100%;justify-content:space-between;gap:14px;font-size:13.5px}
-  .nav-links a{padding:8px 2px}
-  section[id],article[id]{scroll-margin-top:122px}
-}
-/* Mobile compare rows keep their column meaning */
-@media(max-width:640px){
-  .compare-row{gap:3px}
-  .compare-row span:nth-of-type(1)::before{content:"Best for — ";font-weight:700;color:var(--ink)}
-  .compare-row span:nth-of-type(2)::before{content:"Channel — ";font-weight:700;color:var(--ink)}
-}
-@media(prefers-reduced-motion:reduce){.skip-link,.order-btn{transition:none}}
-
-/* ===== dedicated chat pages (v2) ===== */
+.cp-loading::before{content:"";display:block;width:26px;height:26px;margin:0 auto 12px;border-radius:50%;border:3px solid rgba(128,128,128,.3);border:3px solid color-mix(in srgb,var(--cp-accent) 25%,transparent);border-top-color:var(--cp-accent);animation:cpSpin .9s linear infinite}
+@keyframes cpSpin{to{transform:rotate(360deg)}}
 #cpChatMount .chat-header{display:none!important}
+/* Composer: the input bar must read as one input — visible container, padded footer, send button inline */
+#cpChatMount .chat-footer{padding:12px 14px calc(12px + env(safe-area-inset-bottom))}
+#cpChatMount .chat-inputs{border-radius:16px;box-shadow:0 2px 10px -4px rgba(15,26,46,.20)}
+#cpChatMount .chat-input-send-button{border-radius:12px}
 .cp-fallback{margin:auto;padding:28px 22px;text-align:center;font-family:var(--cp-font)}
 .cp-fallback p{margin:0 0 14px;font-size:15px;font-weight:600;color:var(--cp-ink)}
-.cp-direct{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:100px;background:var(--cp-accent);color:#fff;font-weight:800;text-decoration:none;font-size:14.5px}
-.cp-pagefoot{max-width:880px;margin:0 auto;width:100%;padding:0 16px 18px;font-size:12.5px;color:var(--cp-ink);opacity:.65;text-align:center}
+.cp-direct{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:100px;background:var(--cp-accent);background:var(--cp-btn-bg,var(--cp-accent));color:#fff;color:var(--cp-btn-color,#fff);font-weight:800;text-decoration:none;font-size:14.5px}
+.cp-pagefoot{max-width:880px;margin:0 auto;width:100%;padding:0 16px 18px;font-size:12.5px;color:var(--cp-ink);opacity:.75;text-align:center}
+.cp-pagefoot a{font-weight:700}
+@media(max-width:640px){.cp-wrap{padding:10px 12px calc(16px + env(safe-area-inset-bottom))}.cp-head{padding:14px;border-radius:14px}.cp-head h1{font-size:18px}.cp-frame{min-height:max(380px,calc(100dvh - 250px))}.cp-panel{min-height:max(380px,calc(100dvh - 250px));border-radius:14px}.cp-live{min-height:max(380px,calc(100dvh - 250px))}}
+@media(prefers-reduced-motion:reduce){.cp-loading::before{animation:none}.skip-link{transition:none}}
 </style>
 </head>
-<body>
-<main id="chatView" aria-label="Live chatbot" style="--cp-bg:#0F172A;--cp-ink:#E2E8F0;--cp-head-bg:#0B1120;--cp-head-color:#FDE68A;--cp-accent:#C9A86A;--cp-font:Georgia, "Times New Roman", serif;--cp-panel-bg:#0D1526;color-scheme:dark">
+<body style="background:#0F172A">
+<a class="skip-link" href="#cpChatMount">Skip to the live chat</a>
+<main id="chatView" aria-label="Live chatbot" style="--cp-bg:#0F172A;--cp-ink:#E2E8F0;--cp-head-bg:#0B1120;--cp-head-color:#FDE68A;--cp-accent:#C9A86A;--cp-font:Georgia, "Times New Roman", serif;--cp-panel-bg:#0D1526;--cp-btn-bg:#C9A86A;--cp-btn-color:#111827;color-scheme:dark">
   <div class="chat-page">
     <div class="cp-wrap">
-      <div class="cp-top"><a class="cp-back" href="index.html#bot4">&#8592; Back to portfolio</a></div>
+      <div class="cp-top"><a class="cp-back" href="index.html#bot4">&#8592; Back to portfolio</a><nav class="cp-pager" aria-label="Other bots"><a href="carepoint.html">&#8592; CarePoint Dental & Medical</a><a href="aurelia.html">The Aurelia Hotel &#8594;</a></nav></div>
       <header class="cp-head">
         <div class="cp-avatar" aria-hidden="true">◆</div>
         <div>
@@ -389,15 +85,15 @@ section[id],article[id]{scroll-margin-top:88px}
       </header>
       <div class="cp-frame">
         <div class="cp-panel">
-          <div class="cp-live" id="cpChatMount"><p class="cp-loading">Connecting to the live chat&#8230;</p></div>
+          <div class="cp-live" id="cpChatMount" tabindex="-1"><noscript><div class="cp-fallback"><p>The live chat needs JavaScript enabled.</p><p><a class="cp-direct" href="https://beaconfrontdeskteam.app.n8n.cloud/webhook/e89aacc1-6445-4808-a425-b4bf67b0e564/chat" target="_blank" rel="noopener">Open the Sterling Estates chat</a></p></div></noscript><p class="cp-loading" aria-live="polite">Connecting to the live chat&#8230;</p></div>
         </div>
       </div>
     </div>
-    <p class="cp-pagefoot">Live AI chatbot by Beacon Automation — built on n8n. It answers from its configured knowledge; for anything sensitive it will offer a human follow-up.</p>
+    <p class="cp-pagefoot">Live AI chatbot by Beacon Automation — built on n8n. It answers from its configured knowledge; for anything sensitive it will offer a human follow-up.<br/>Live demo on our n8n trial instance — review before the trial ends ~21 Dec 2026.<br/><a href="index.html#packages">See packages</a> · <a href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener">Order this bot on Fiverr</a></p>
   </div>
 </main>
 <script type="module">
-var BOT = {"name": "Sterling Estates", "role": "Real Estate Qualifier · Luxury Property Advisor", "avatar": "◆", "shortName": "Sterling Estates", "section": "bot4", "chatUrl": "https://beaconfrontdeskteam.app.n8n.cloud/webhook/e89aacc1-6445-4808-a425-b4bf67b0e564/chat", "scheme": "dark", "greeting": ["Good evening, welcome to Sterling Estates. Are you looking to buy, rent, or invest? Share your preferred area and budget — I'll curate matching residences."], "theme": {"bg": "#0F172A", "ink": "#E2E8F0", "headBg": "#0B1120", "headColor": "#FDE68A", "accent": "#C9A86A", "font": "Georgia, \"Times New Roman\", serif", "panelBg": "#0D1526", "bubbleBg": "#1E293B", "bubbleColor": "#E2E8F0", "bubbleBorder": "#334155", "btnBg": "#C9A86A", "btnColor": "#111827"}};
+var BOT = {"name": "Sterling Estates", "role": "Real Estate Qualifier · Luxury Property Advisor", "avatar": "◆", "shortName": "Sterling Estates", "section": "bot4", "chatUrl": "https://beaconfrontdeskteam.app.n8n.cloud/webhook/e89aacc1-6445-4808-a425-b4bf67b0e564/chat", "greeting": ["Welcome to Sterling Estates. Are you looking to buy, rent, or invest? Share your preferred area and budget — I'll curate matching residences."], "theme": {"bg": "#0F172A", "ink": "#E2E8F0", "headBg": "#0B1120", "headColor": "#FDE68A", "accent": "#C9A86A", "font": "Georgia, \"Times New Roman\", serif", "panelBg": "#0D1526", "bubbleBg": "#1E293B", "bubbleColor": "#E2E8F0", "bubbleBorder": "#334155", "btnBg": "#C9A86A", "btnColor": "#111827", "btnHover": "#B8975A", "containerBorder": "#334155"}};
 var mountEl = document.getElementById('cpChatMount');
 var t = BOT.theme;
 mountEl.style.setProperty('--chat--color-primary', t.accent);
@@ -411,9 +107,18 @@ mountEl.style.setProperty('--chat--message--user--background', t.accent);
 mountEl.style.setProperty('--chat--message--user--color', t.btnColor);
 mountEl.style.setProperty('--chat--toggle--background', t.accent);
 mountEl.style.setProperty('--chat--input--send--button--background', t.accent);
-mountEl.style.setProperty('--chat--input--send--button--background-hover', t.accent);
+mountEl.style.setProperty('--chat--input--send--button--background-hover', t.btnHover);
 mountEl.style.setProperty('--chat--input--send--button--color', t.btnColor);
 mountEl.style.setProperty('--chat--input--send--button--color-hover', t.btnColor);
+mountEl.style.setProperty('--chat--input--container--background', t.bubbleBg);
+mountEl.style.setProperty('--chat--input--container--border', '1px solid ' + t.containerBorder);
+mountEl.style.setProperty('--chat--input--container--border-radius', '16px');
+mountEl.style.setProperty('--chat--footer--padding', '12px 14px calc(12px + env(safe-area-inset-bottom))');
+mountEl.style.setProperty('--chat--input--font-size', '16px');
+mountEl.style.setProperty('--chat--message--font-size', '15px');
+mountEl.style.setProperty('--chat--spacing', '1rem');
+mountEl.style.setProperty('--chat--border-radius', '12px');
+mountEl.style.setProperty('--chat--color-primary-shade-50', t.btnHover);
 mountEl.style.setProperty('--chat--footer--background', t.panelBg);
 mountEl.style.setProperty('--chat--footer--color', t.ink);
 mountEl.style.setProperty('--chat--body--background', t.panelBg);
@@ -434,13 +139,14 @@ import('https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js').then(fun
       subtitle: BOT.role,
       footer: '',
       getStarted: 'Start chatting',
-      inputPlaceholder: 'Type your message...',
-      closeButtonTooltip: 'Close'
+      inputPlaceholder: 'Share your area and budget…'
     } }
   });
-}).catch(function(){
-  mountEl.innerHTML = '<div class="cp-fallback"><p>The live chat could not load just now. Check your connection, or open the chat directly:</p><p><a class="cp-direct" href="' + BOT.chatUrl + '" target="_blank" rel="noopener">Open the ' + BOT.shortName + ' chat</a></p></div>';
-});
+}).catch(showFallback);
+setTimeout(function(){ if(!mountEl.querySelector('.n8n-chat')){ showFallback(); } }, 20000);
+function showFallback(){
+  mountEl.innerHTML = '<div class="cp-fallback"><p>The live chat could not load just now. Check your connection, or open the chat directly (unbranded n8n page):</p><p><a class="cp-direct" href="' + BOT.chatUrl + '" target="_blank" rel="noopener">Open the ' + BOT.shortName + ' chat</a></p></div>';
+}
 </script>
 </body>
 </html>

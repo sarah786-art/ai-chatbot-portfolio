@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sarah786-art.github.io/ai-chatbot-portfolio/sitemap.xml

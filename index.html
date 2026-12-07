@@ -4,18 +4,21 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
-<meta name="description" content="Beacon Automation portfolio: 7 live AI chatbot systems built on n8n — WhatsApp booking, e-commerce sales, clinic, real estate, hotel, SaaS support and finance lead bots. Talk to the real bots, compare systems and see fixed packages."/>
+<meta name="description" content="7 live AI chatbots built on n8n — WhatsApp booking, e-commerce, clinic, real estate, hotel, SaaS and finance bots. Talk to the real bots and see fixed packages."/>
 <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)"/>
 <meta name="theme-color" content="#0B0F19" media="(prefers-color-scheme: dark)"/>
 <meta property="og:type" content="website"/>
-<meta property="og:title" content="AI Chatbot Portfolio — 7 Production Systems"/>
+<meta property="og:title" content="AI Chatbot Portfolio — 7 Live Chatbot Systems"/>
 <meta property="og:description" content="7 live AI chatbots across 7 industries, built on n8n. Open any bot and talk to the real thing — booking, sales, support and lead qualification, 24/7."/>
+<link rel="canonical" href="https://sarah786-art.github.io/ai-chatbot-portfolio/"/>
+<meta property="og:url" content="https://sarah786-art.github.io/ai-chatbot-portfolio/"/>
+<meta name="twitter:card" content="summary"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1A2E'/%3E%3Cpath d='M32 13 L51 32 L32 51 L13 32 Z' fill='none' stroke='%235EEAD4' stroke-width='5'/%3E%3C/svg%3E"/>
-<title>AI Chatbot Portfolio — 7 Production Systems</title>
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1A2E'/%3E%3Cpath d='M32 13 L51 32 L32 51 L13 32 Z' fill='none' stroke='%235EEAD4' stroke-width='5'/%3E%3C/svg%3E"/>
+<title>AI Chatbot Portfolio — 7 Live Chatbot Systems</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preconnect" href="https://beaconfrontdeskteam.app.n8n.cloud" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -33,14 +36,14 @@ button,input{font:inherit;min-height:44px}
 .mono{font-family:"JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;font-size:11px;font-weight:600}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 /* NAV */
-.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:50;background:var(--bg);background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px}
 .logo-mark{width:36px;height:36px;background:#0F1A2E;color:#fff;display:grid;place-items:center;border-radius:9px;font-size:18px}
 @media(prefers-color-scheme:dark){.logo-mark{background:#C9A86A;color:#111}}
 .nav-links{display:none;gap:28px;font-size:14px;font-weight:600;color:var(--ink2)}
 @media(min-width:800px){.nav-links{display:flex}}
-.nav-cta{background:#0F1A2E;color:#fff;padding:10px 18px;border-radius:100px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap;flex-shrink:0}
+.nav-cta{background:#0F1A2E;color:#fff;padding:10px 18px;border-radius:100px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap;flex-shrink:0;min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:640px){.nav-cta{padding:9px 13px;font-size:13px}.logo{font-size:16px;gap:8px}.logo span.hide-m{display:none}}
 @media(prefers-color-scheme:dark){.nav-cta{background:#fff;color:#0F1A2E}}
 /* HERO */
@@ -91,14 +94,16 @@ button,input{font:inherit;min-height:44px}
 .flow span{background:var(--bg);border:1px solid var(--line);padding:6px 9px;border-radius:8px}
 .flow i{font-style:normal;opacity:.4}
 .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+@media(max-width:480px){.metrics{grid-template-columns:1fr 1fr}.metric:nth-child(3){grid-column:1/-1}}
 .metric{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
 .metric b{font-size:20px;display:block;line-height:1}
 .metric span{font-size:12px;color:var(--ink2);font-weight:600}
 /* CHAT DEMOS - BASE */
 .demo-wrap{position:sticky;top:84px}
+@media(max-width:959px){.demo-wrap{position:static}}
 .demo-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .demo-label span{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
-.live-dot{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#059669}
+.live-dot{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#047857}
 .live-dot::before{content:"";width:8px;height:8px;background:#10B981;border-radius:50%;box-shadow:0 0 0 4px #10B98122}
 .chat{border-radius:22px;overflow:hidden;border:1px solid #00000014;box-shadow:0 20px 40px rgba(0,0,0,.12);display:flex;flex-direction:column;height:auto;background:#fff;color:#111}
 .chat-head{padding:14px 16px;display:flex;align-items:center;gap:12px}
@@ -354,7 +359,7 @@ section[id],article[id]{scroll-margin-top:88px}
 /* Mobile: section links return as a second nav row instead of vanishing */
 @media(max-width:799px){
   .nav-in{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:4px}
-  .nav-links{display:flex;order:3;width:100%;justify-content:space-between;gap:14px;font-size:13.5px}
+  .nav-links{display:flex;order:3;width:100%;justify-content:flex-start;flex-wrap:wrap;gap:2px 18px;font-size:13.5px}
   .nav-links a{padding:8px 2px}
   section[id],article[id]{scroll-margin-top:122px}
 }
@@ -366,50 +371,51 @@ section[id],article[id]{scroll-margin-top:88px}
 }
 @media(prefers-reduced-motion:reduce){.skip-link,.order-btn{transition:none}}
 </style>
-<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet"/>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"AI Chatbot Portfolio — 7 Live Chatbot Systems","itemListElement":[{"@type":"ListItem","position":1,"url":"https://sarah786-art.github.io/ai-chatbot-portfolio/front-desk.html","name":"Front Desk & Booking Bot"},{"@type":"ListItem","position":2,"url":"https://sarah786-art.github.io/ai-chatbot-portfolio/stride-store.html","name":"E-Commerce Sales Assistant"},{"@type":"ListItem","position":3,"url":"https://sarah786-art.github.io/ai-chatbot-portfolio/carepoint.html","name":"Clinic Patient Assistant"},{"@type":"ListItem","position":4,"url":"https://sarah786-art.github.io/ai-chatbot-portfolio/sterling-estates.html","name":"Real Estate Qualifier"},{"@type":"ListItem","position":5,"url":"https://sarah786-art.github.io/ai-chatbot-portfolio/aurelia.html","name":"Hotel Concierge"},{"@type":"ListItem","position":6,"url":"https://sarah786-art.github.io/ai-chatbot-portfolio/nexa.html","name":"SaaS Support Agent"},{"@type":"ListItem","position":7,"url":"https://sarah786-art.github.io/ai-chatbot-portfolio/northpeak.html","name":"Finance & Lead Advisor"}]}</script>
 </head>
-<body>
+<body id="top">
 <a class="skip-link" href="#portfolio">Skip to the portfolio</a>
 <noscript><div style="background:#0F1A2E;color:#fff;text-align:center;padding:12px 16px;font-size:14px;font-weight:600">This portfolio's live bot pages need JavaScript enabled — the bots themselves run on n8n.</div></noscript>
 <header class="nav"><div class="wrap nav-in">
-  <a class="logo" href="#" aria-label="Beacon Automation — back to top" style="text-decoration:none"><span class="logo-mark">◈</span> Beacon <span class="hide-m" style="font-weight:500;color:var(--ink2)">Automation</span></a>
+  <a class="logo" href="#top" aria-label="Beacon Automation — back to top" style="text-decoration:none"><span class="logo-mark">◈</span> Beacon <span class="hide-m" style="font-weight:500;color:var(--ink2)">Automation</span></a>
   <nav class="nav-links" aria-label="Sections"><a href="#portfolio">Portfolio</a><a href="#compare">Compare</a><a href="#how">How It Works</a><a href="#packages">Packages</a></nav>
-  <a class="nav-cta" href="#packages">Start a Project →</a>
+  <a class="nav-cta" href="#packages">Start on Fiverr →</a>
 </div></header>
-
+<main>
 <section class="hero"><div class="wrap">
   <div class="hero-grid">
     <div>
       <span class="mono" style="color:#0F766E">● n8n AI Automation — Portfolio 2026</span>
       <h1>7 AI chatbots.<br><em>7 industries.</em><br>One system built to scale.</h1>
-      <p class="lead">All 7 chatbots on this page are live, working bots built on n8n — not mockups. Open any bot below and talk to the real thing right now: booking, sales, support and lead qualification, running 24/7.</p>
+      <p class="lead">All 7 chatbots linked from this page are live, working bots built on n8n — not mockups. Open any bot and talk to the real thing right now: booking, sales, support and lead qualification, running 24/7.</p>
       <div class="hero-actions"><a href="#portfolio" class="btn btn-dark">Talk to a Live Bot ↓</a><a href="#how" class="btn">See n8n Workflow</a></div>
-      <div class="hero-meta"><span class="pill">WhatsApp Business API</span><span class="pill">● Live on n8n</span><span class="pill">Google Calendar</span><span class="pill">CRM Sync</span><span class="pill">24/7 Auto-Reply</span></div>
+      <div class="hero-meta"><span class="pill">WhatsApp &amp; Web Chat</span><span class="pill">● Live on n8n</span><span class="pill">Google Calendar</span><span class="pill">CRM Sync</span><span class="pill">24/7 Auto-Reply</span></div>
     </div>
     <div class="stats">
       <div class="stat"><b>07</b><span>Complete chatbot systems</span></div>
       <div class="stat"><b>&lt; 3 sec</b><span>Target first-response time</span></div>
       <div class="stat"><b>24 / 7</b><span>Booking &amp; support coverage</span></div>
-      <div class="stat"><b>6+</b><span>Integrations per bot — Calendar, Sheets, CRM, Payments</span></div>
+      <div class="stat"><b>4</b><span>Core integrations — Calendar, Sheets, CRM, Payments</span></div>
     </div>
   </div>
 </div></section>
 
-<section class="section" id="portfolio" style="padding-top:20px"><div class="wrap">
+<section class="section" id="portfolio"><div class="wrap">
   <div class="sec-head"><div><span class="mono" style="color:#0F766E">The Portfolio</span><h2>Choose a system to explore</h2></div><p style="color:var(--ink2);max-width:380px;margin:0">Each bot is live on n8n, with its own personality and workflow — designed for its industry, not a copy-paste template.</p></div>
   <div class="index-grid">
-    <a href="#bot1" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#DCFCE7;color:#128C7E" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></span><span class="ic-num">01 / WHATSAPP</span></div><h3>Front Desk &amp; Booking Bot</h3><p>For clinics, salons &amp; restaurants. Books, confirms and reminds — entirely on WhatsApp.</p><div class="ic-tags"><span>WhatsApp API</span><span>Calendar</span><span>Reminders</span></div></a>
-    <a href="#bot2" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#FFEDD5;color:#EA580C" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.8H8a1.8 1.8 0 0 1-1.8-1.8L5 8Z"/><path d="M8.5 10.5v-4a3.5 3.5 0 0 1 7 0v4"/></svg></span><span class="ic-num">02 / COMMERCE</span></div><h3>E-Commerce Sales Assistant</h3><p>Recommends products, recovers carts and closes sales inside the chat.</p><div class="ic-tags"><span>Shopify</span><span>Product Cards</span><span>Checkout</span></div></a>
-    <a href="#bot3" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#DBEAFE;color:#2563EB" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><path d="M12 8.2v7.6M8.2 12h7.6"/></svg></span><span class="ic-num">03 / HEALTHCARE</span></div><h3>Clinic Patient Assistant</h3><p>Triage, doctor schedules, insurance checks and appointment booking.</p><div class="ic-tags"><span>Triage Flow</span><span>Intake Forms</span><span>Escalation</span></div></a>
-    <a href="#bot4" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#FEF3C7;color:#B08D4F" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.2 12 4l8 7.2"/><path d="M6.3 9.8V20h11.4V9.8"/><path d="M10 20v-5.2h4V20"/></svg></span><span class="ic-num">04 / REAL ESTATE</span></div><h3>Real Estate Qualifier</h3><p>Qualifies buyers, shows matching listings and books viewings automatically.</p><div class="ic-tags"><span>Lead Scoring</span><span>Listings</span><span>Viewings</span></div></a>
-    <a href="#bot5" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#F5EFE6;color:#8A6D3B" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 18.5h17"/><path d="M12 8a8 8 0 0 1 8 8H4a8 8 0 0 1 8-8Z"/><path d="M12 8V6"/><circle cx="12" cy="4.2" r="1.1"/></svg></span><span class="ic-num">05 / HOSPITALITY</span></div><h3>Hotel Concierge</h3><p>Luxury guest experience — rooms, spa, dining and local experiences, 24/7.</p><div class="ic-tags"><span>Concierge</span><span>Multi-language</span><span>Upsell</span></div></a>
-    <a href="#bot6" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#164E63;color:#67E8F9" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="m7 9.2 3 2.8-3 2.8"/><path d="M12.5 15.2H17"/></svg></span><span class="ic-num">06 / SAAS</span></div><h3>SaaS Support Agent</h3><p>Resolves tickets from your docs, escalates smartly, never sleeps.</p><div class="ic-tags"><span>RAG / Docs</span><span>Tickets</span><span>Escalation</span></div></a>
-    <a href="#bot7" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#CCFBF1;color:#0F766E" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v15.5h16"/><path d="M8.2 15.5v-3.8M12 15.5V7.8M15.8 15.5v-5.6"/></svg></span><span class="ic-num">07 / FINANCE</span></div><h3>Finance &amp; Lead Advisor</h3><p>Qualifies leads, explains plans and books advisor calls with full CRM notes.</p><div class="ic-tags"><span>Qualification</span><span>CRM</span><span>Advisor Booking</span></div></a>
+    <a href="front-desk.html" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#DCFCE7;color:#128C7E" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></span><span class="ic-num">01 / WHATSAPP</span></div><h3>Front Desk &amp; Booking Bot</h3><p>For clinics, salons &amp; restaurants. Books, confirms and reminds — entirely on WhatsApp.</p><div class="ic-tags"><span>WhatsApp API</span><span>Calendar</span><span>Reminders</span></div></a>
+    <a href="stride-store.html" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#FFEDD5;color:#EA580C" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.8H8a1.8 1.8 0 0 1-1.8-1.8L5 8Z"/><path d="M8.5 10.5v-4a3.5 3.5 0 0 1 7 0v4"/></svg></span><span class="ic-num">02 / COMMERCE</span></div><h3>E-Commerce Sales Assistant</h3><p>Recommends products, recovers carts and closes sales inside the chat.</p><div class="ic-tags"><span>Shopify</span><span>Product Cards</span><span>Checkout</span></div></a>
+    <a href="carepoint.html" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#DBEAFE;color:#2563EB" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><path d="M12 8.2v7.6M8.2 12h7.6"/></svg></span><span class="ic-num">03 / HEALTHCARE</span></div><h3>Clinic Patient Assistant</h3><p>Triage, doctor schedules, insurance checks and appointment booking.</p><div class="ic-tags"><span>Triage Flow</span><span>Intake Forms</span><span>Escalation</span></div></a>
+    <a href="sterling-estates.html" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#FEF3C7;color:#B08D4F" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.2 12 4l8 7.2"/><path d="M6.3 9.8V20h11.4V9.8"/><path d="M10 20v-5.2h4V20"/></svg></span><span class="ic-num">04 / REAL ESTATE</span></div><h3>Real Estate Qualifier</h3><p>Qualifies buyers, shows matching listings and books viewings automatically.</p><div class="ic-tags"><span>Lead Scoring</span><span>Listings</span><span>Viewings</span></div></a>
+    <a href="aurelia.html" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#F5EFE6;color:#8A6D3B" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 18.5h17"/><path d="M12 8a8 8 0 0 1 8 8H4a8 8 0 0 1 8-8Z"/><path d="M12 8V6"/><circle cx="12" cy="4.2" r="1.1"/></svg></span><span class="ic-num">05 / HOSPITALITY</span></div><h3>Hotel Concierge</h3><p>Luxury guest experience — rooms, spa, dining and local experiences, 24/7.</p><div class="ic-tags"><span>Concierge</span><span>Multi-language</span><span>Upsell</span></div></a>
+    <a href="nexa.html" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#164E63;color:#67E8F9" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="m7 9.2 3 2.8-3 2.8"/><path d="M12.5 15.2H17"/></svg></span><span class="ic-num">06 / SAAS</span></div><h3>SaaS Support Agent</h3><p>Resolves tickets from your docs, escalates smartly, never sleeps.</p><div class="ic-tags"><span>RAG / Docs</span><span>Tickets</span><span>Escalation</span></div></a>
+    <a href="northpeak.html" class="index-card"><div class="ic-top"><span class="ic-icon" style="background:#CCFBF1;color:#0F766E" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v15.5h16"/><path d="M8.2 15.5v-3.8M12 15.5V7.8M15.8 15.5v-5.6"/></svg></span><span class="ic-num">07 / FINANCE</span></div><h3>Finance &amp; Lead Advisor</h3><p>Qualifies leads, explains plans and books advisor calls with full CRM notes.</p><div class="ic-tags"><span>Qualification</span><span>CRM</span><span>Advisor Booking</span></div></a>
     <div class="index-card custom-card" style="background:#0F1A2E;color:#fff;border-color:#0F1A2E"><h3 style="font-size:20px">Need a custom bot?</h3><p style="color:#CBD5E1">Every system is built on n8n — so workflows can be extended to any CRM, calendar, payment or internal tool your business already uses.</p><a href="#packages" style="color:#5EEAD4;font-weight:800;text-decoration:none">View Packages →</a></div>
   </div>
 </div></section>
 
-<div class="wrap showcase" id="demos">
+<section class="wrap showcase" id="demos" aria-label="Bot case studies">
 
 <!-- BOT 1 -->
 <article class="case" id="bot1">
@@ -421,11 +427,11 @@ section[id],article[id]{scroll-margin-top:88px}
     <div class="workflow"><h3>n8n Workflow</h3><div class="flow"><span>WhatsApp Trigger</span><i>→</i><span>AI Intent</span><i>→</i><span>Google Calendar</span><i>→</i><span>Confirmation</span><i>→</i><span>Reminder Cron</span></div></div>
     <div class="metrics"><div class="metric"><b>24/7</b><span>Designed for after-hours booking</span></div><div class="metric"><b>2×</b><span>Reminders per booking — 24h & 1h before</span></div><div class="metric"><b>&lt;3s</b><span>Target reply time</span></div></div>
   </div>
-  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Online</span></div>
-    <div class="chat t-wa">
+  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Live demo</span></div>
+    <div class="chat t-wa" role="group" aria-label="Preview of a sample conversation with the Front Desk bot — not interactive; use the button below to open the live chat">
       <div class="chat-head"><div class="avatar" aria-hidden="true">🏥</div><div><h3>Beacon Clinic — Front Desk</h3><p>online • replies instantly</p></div></div>
-      <div class="chat-body"><div class="msg bot">Assalam-o-Alaikum! 👋 Welcome to Beacon Clinic. I can book, reschedule or answer questions about our doctors.<small>09:41</small></div><div class="msg bot">What would you like to do today?<small>09:41</small></div><div class="msg user">I need an appointment for tomorrow morning.<small>09:42</small></div><div class="msg bot">Of course — morning slots are open tomorrow. Which doctor would you like to see?<small>09:42</small></div></div>
-      <div class="chat-cta"><a class="live-btn" href="front-desk.html">Try the live chatbot</a><p class="live-note">The real bot — chat right here on this page.</p></div>
+      <div class="chat-body"><div class="msg bot">Assalam-o-Alaikum! 👋 Welcome to Beacon Clinic. I can book, reschedule or answer questions about our doctors.</div><div class="msg bot">What would you like to do today?</div><div class="msg user">I need an appointment for tomorrow morning.</div><div class="msg bot">Of course — morning slots are open tomorrow. Which doctor would you like to see?</div></div>
+      <div class="chat-cta"><a class="live-btn" href="front-desk.html">Try the live chatbot</a><p class="live-note">Opens that bot’s own live chat page.</p></div>
     </div>
   </div>
 </article>
@@ -440,11 +446,11 @@ section[id],article[id]{scroll-margin-top:88px}
     <div class="workflow"><h3>n8n Workflow</h3><div class="flow"><span>Web Chat</span><i>→</i><span>Catalogue API</span><i>→</i><span>Recommendation AI</span><i>→</i><span>Checkout Link</span><i>→</i><span>Cart Recovery</span></div></div>
     <div class="metrics"><div class="metric"><b>Live</b><span>Catalogue & product cards in chat</span></div><div class="metric"><b>2-step</b><span>Cart recovery sequence — 1h & 24h</span></div><div class="metric"><b>24/7</b><span>Sales coverage by design</span></div></div>
   </div>
-  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Online</span></div>
-    <div class="chat t-shop">
-      <div class="chat-head"><div class="avatar" aria-hidden="true">👟</div><div><h3>Stride — Store Assistant</h3><p>★ 4.9 • Free delivery over $75</p></div></div>
+  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Live demo</span></div>
+    <div class="chat t-shop" role="group" aria-label="Preview of a sample conversation with the Stride store bot — not interactive; use the button below to open the live chat">
+      <div class="chat-head"><div class="avatar" aria-hidden="true">👟</div><div><h3>Stride — Store Assistant</h3><p>Running shoes • Sneakers • Gifts</p></div></div>
       <div class="chat-body"><div class="msg bot">Hey! Welcome to Stride 👟 Looking for running shoes, sneakers, or something for a gift? Tell me your budget and I'll find the perfect pair.</div><div class="msg user">Lightweight running shoes, please.</div><div class="msg bot">Great — tell me your size and budget, and I'll pull the best matches with checkout links.</div></div>
-      <div class="chat-cta"><a class="live-btn" href="stride-store.html">Try the live chatbot</a><p class="live-note">The real bot — chat right here on this page.</p></div>
+      <div class="chat-cta"><a class="live-btn" href="stride-store.html">Try the live chatbot</a><p class="live-note">Opens that bot’s own live chat page.</p></div>
     </div>
   </div>
 </article>
@@ -459,11 +465,11 @@ section[id],article[id]{scroll-margin-top:88px}
     <div class="workflow"><h3>n8n Workflow</h3><div class="flow"><span>Patient Chat</span><i>→</i><span>Triage Logic</span><i>→</i><span>Doctor Schedule</span><i>→</i><span>Intake Sheet</span><i>→</i><span>Follow-up</span></div></div>
     <div class="metrics"><div class="metric"><b>Guided</b><span>Triage with human escalation rules</span></div><div class="metric"><b>Pre-visit</b><span>Intake collected before arrival</span></div><div class="metric"><b>Priority</b><span>Red-flag symptoms flagged to staff</span></div></div>
   </div>
-  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Online</span></div>
-    <div class="chat t-health">
-      <div class="chat-head"><div class="avatar" aria-hidden="true">✚</div><div><h3>CarePoint Dental &amp; Medical</h3><p style="color:#2563EB">Verified Clinic • Mon–Sat 9am–9pm</p></div></div>
+  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Live demo</span></div>
+    <div class="chat t-health" role="group" aria-label="Preview of a sample conversation with the CarePoint clinic bot — not interactive; use the button below to open the live chat">
+      <div class="chat-head"><div class="avatar" aria-hidden="true">✚</div><div><h3>CarePoint Dental &amp; Medical</h3><p style="color:#2563EB">Dental & Medical • Mon–Sat 9am–9pm</p></div></div>
       <div class="chat-body"><div class="msg bot">Hello, I'm Aria from CarePoint. I can help you find the right doctor, check fees, or book a visit. How are you feeling today?</div><div class="msg user">Do you offer teeth cleaning, and what does it cost?</div><div class="msg bot">Yes, we do. I can share the fee and check today's slots with the next available dentist — shall I?</div></div>
-      <div class="chat-cta"><a class="live-btn" href="carepoint.html">Try the live chatbot</a><p class="live-note">The real bot — chat right here on this page.</p></div>
+      <div class="chat-cta"><a class="live-btn" href="carepoint.html">Try the live chatbot</a><p class="live-note">Opens that bot’s own live chat page.</p></div>
     </div>
   </div>
 </article>
@@ -478,11 +484,11 @@ section[id],article[id]{scroll-margin-top:88px}
     <div class="workflow"><h3>n8n Workflow</h3><div class="flow"><span>Lead Chat</span><i>→</i><span>Qualification</span><i>→</i><span>Listing Match</span><i>→</i><span>Lead Score</span><i>→</i><span>CRM + Viewing</span></div></div>
     <div class="metrics"><div class="metric"><b>4 Qs</b><span>Budget · Area · Timeline · Finance</span></div><div class="metric"><b>90 sec</b><span>Designed qualification flow length</span></div><div class="metric"><b>24/7</b><span>Lead capture, incl. after hours</span></div></div>
   </div>
-  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Online</span></div>
-    <div class="chat t-estate">
+  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Live demo</span></div>
+    <div class="chat t-estate" role="group" aria-label="Preview of a sample conversation with the Sterling Estates bot — not interactive; use the button below to open the live chat">
       <div class="chat-head"><div class="avatar" aria-hidden="true">◆</div><div><h3 style="font-family:Georgia,serif">Sterling Estates</h3><p>Luxury Property Advisor</p></div></div>
-      <div class="chat-body"><div class="msg bot">Good evening, welcome to Sterling Estates. Are you looking to buy, rent, or invest? Share your preferred area and budget — I'll curate matching residences.</div><div class="msg user">I'm looking to buy a 3-bed apartment in the Marina district.</div><div class="msg bot">Excellent. What budget range should I work within, and when are you hoping to move?</div></div>
-      <div class="chat-cta"><a class="live-btn" href="sterling-estates.html">Try the live chatbot</a><p class="live-note">The real bot — chat right here on this page.</p></div>
+      <div class="chat-body"><div class="msg bot">Welcome to Sterling Estates. Are you looking to buy, rent, or invest? Share your preferred area and budget — I'll curate matching residences.</div><div class="msg user">I'm looking to buy a 3-bed apartment in the Marina district.</div><div class="msg bot">Excellent. What budget range should I work within, and when are you hoping to move?</div></div>
+      <div class="chat-cta"><a class="live-btn" href="sterling-estates.html">Try the live chatbot</a><p class="live-note">Opens that bot’s own live chat page.</p></div>
     </div>
   </div>
 </article>
@@ -497,11 +503,11 @@ section[id],article[id]{scroll-margin-top:88px}
     <div class="workflow"><h3>n8n Workflow</h3><div class="flow"><span>Guest Chat</span><i>→</i><span>Language Detect</span><i>→</i><span>PMS / Rates</span><i>→</i><span>Reservation</span><i>→</i><span>Staff Task</span></div></div>
     <div class="metrics"><div class="metric"><b>Direct</b><span>Booking flow inside chat</span></div><div class="metric"><b>4 Lang</b><span>EN · AR · UR · FR by design</span></div><div class="metric"><b>Suite</b><span>Upsell step built into room flow</span></div></div>
   </div>
-  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Online</span></div>
-    <div class="chat t-hotel">
+  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Live demo</span></div>
+    <div class="chat t-hotel" role="group" aria-label="Preview of a sample conversation with the Aurelia hotel bot — not interactive; use the button below to open the live chat">
       <div class="chat-head"><div class="avatar" aria-hidden="true">✦</div><div><h3>The Aurelia Hotel</h3><p>Concierge • At your service</p></div></div>
-      <div class="chat-body"><div class="msg bot">Good evening, and welcome to The Aurelia. I would be delighted to assist with a reservation, our spa, or this evening's dining. How may I help you?</div><div class="msg user">Is the spa open this evening?</div><div class="msg bot">It is — until 10 p.m. Shall I reserve a treatment for you, or would you prefer tonight's dining options first?</div></div>
-      <div class="chat-cta"><a class="live-btn" href="aurelia.html">Try the live chatbot</a><p class="live-note">The real bot — chat right here on this page.</p></div>
+      <div class="chat-body"><div class="msg bot">Welcome to The Aurelia. I would be delighted to assist with a reservation, our spa, or dining. How may I help you?</div><div class="msg user">Is the spa open this evening?</div><div class="msg bot">It is — until 10 p.m. Shall I reserve a treatment for you, or would you prefer tonight's dining options first?</div></div>
+      <div class="chat-cta"><a class="live-btn" href="aurelia.html">Try the live chatbot</a><p class="live-note">Opens that bot’s own live chat page.</p></div>
     </div>
   </div>
 </article>
@@ -516,11 +522,11 @@ section[id],article[id]{scroll-margin-top:88px}
     <div class="workflow"><h3>n8n Workflow</h3><div class="flow"><span>Support Chat</span><i>→</i><span>Vector Search</span><i>→</i><span>AI Answer</span><i>→</i><span>Ticket / Resolve</span><i>→</i><span>CSAT Survey</span></div></div>
     <div class="metrics"><div class="metric"><b>RAG</b><span>Answers grounded in your docs</span></div><div class="metric"><b>Auto</b><span>Ticket creation with summary</span></div><div class="metric"><b>&lt;5s</b><span>Target doc-answer time</span></div></div>
   </div>
-  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Online</span></div>
-    <div class="chat t-saas">
-      <div class="chat-head"><div class="avatar" aria-hidden="true">&gt;_</div><div><h3>nexa_support — online</h3><p>docs indexed • v2.4 knowledge base</p></div></div>
+  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Live demo</span></div>
+    <div class="chat t-saas" role="group" aria-label="Preview of a sample conversation with the Nexa support bot — not interactive; use the button below to open the live chat">
+      <div class="chat-head"><div class="avatar" aria-hidden="true">&gt;_</div><div><h3>Nexa Support</h3><p>Answers from your own docs</p></div></div>
       <div class="chat-body"><div class="msg bot">// Hello. I'm Nexa Support. Ask me about billing, API limits, integrations or errors — I answer from the official docs.</div><div class="msg user">How do I raise my API rate limit?</div><div class="msg bot">// From the docs: limits are set per plan under Settings → API. I can open a ticket to request an increase — shall I?</div></div>
-      <div class="chat-cta"><a class="live-btn" href="nexa.html">Try the live chatbot</a><p class="live-note">The real bot — chat right here on this page.</p></div>
+      <div class="chat-cta"><a class="live-btn" href="nexa.html">Try the live chatbot</a><p class="live-note">Opens that bot’s own live chat page.</p></div>
     </div>
   </div>
 </article>
@@ -535,27 +541,27 @@ section[id],article[id]{scroll-margin-top:88px}
     <div class="workflow"><h3>n8n Workflow</h3><div class="flow"><span>Lead Chat</span><i>→</i><span>BANT Qualify</span><i>→</i><span>Lead Score</span><i>→</i><span>Calendar Book</span><i>→</i><span>CRM Note</span></div></div>
     <div class="metrics"><div class="metric"><b>BANT</b><span>Structured qualification framework</span></div><div class="metric"><b>Auto</b><span>Every chat logged to CRM by workflow</span></div><div class="metric"><b>~6 min</b><span>Designed qualification chat length</span></div></div>
   </div>
-  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Online</span></div>
-    <div class="chat t-fin">
+  <div class="demo-wrap"><div class="demo-label"><span>Preview — Live Bot on n8n</span><span class="live-dot">Live demo</span></div>
+    <div class="chat t-fin" role="group" aria-label="Preview of a sample conversation with the NorthPeak finance bot — not interactive; use the button below to open the live chat">
       <div class="chat-head"><div class="avatar" aria-hidden="true">◈</div><div><h3>NorthPeak Advisory</h3><p>Financial Planning • Book a free discovery call</p></div></div>
       <div class="chat-body"><div class="msg bot">Welcome to NorthPeak. In about 2 minutes I can understand your goals and match you with the right advisor. Shall we start — are you planning for retirement, investing, or protecting your family?</div><div class="msg user">Retirement — about 15 years away.</div><div class="msg bot">Thank you. A few quick questions on goals and budget, then I'll book your free discovery call with a matching advisor.</div></div>
-      <div class="chat-cta"><a class="live-btn" href="northpeak.html">Try the live chatbot</a><p class="live-note">The real bot — chat right here on this page.</p></div>
+      <div class="chat-cta"><a class="live-btn" href="northpeak.html">Try the live chatbot</a><p class="live-note">Opens that bot’s own live chat page.</p></div>
     </div>
   </div>
 </article>
-</div><!-- /showcase wrap -->
+</section><!-- /showcase wrap -->
 
 <section class="section" id="compare"><div class="wrap">
   <div class="sec-head"><div><span class="mono" style="color:#0F766E">At a Glance</span><h2>All 7 systems compared</h2></div></div>
-  <div class="compare">
-    <div class="compare-row head"><span>System</span><span>Best For</span><span>Primary Channel</span></div>
-    <div class="compare-row"><b>01 · Front Desk &amp; Booking</b><span>Clinics, salons, restaurants</span><span>WhatsApp</span></div>
-    <div class="compare-row"><b>02 · E-Commerce Assistant</b><span>Shopify / WooCommerce stores</span><span>Website + WhatsApp</span></div>
-    <div class="compare-row"><b>03 · Clinic Patient Assistant</b><span>Dental &amp; medical practices</span><span>Website + WhatsApp</span></div>
-    <div class="compare-row"><b>04 · Real Estate Qualifier</b><span>Agencies &amp; developers</span><span>Website + Instagram DM</span></div>
-    <div class="compare-row"><b>05 · Hotel Concierge</b><span>Hotels &amp; resorts</span><span>Website + WhatsApp</span></div>
-    <div class="compare-row"><b>06 · SaaS Support Agent</b><span>Software &amp; digital products</span><span>In-app / Website</span></div>
-    <div class="compare-row"><b>07 · Finance &amp; Lead Advisor</b><span>Agencies, advisors, B2B</span><span>Website + WhatsApp</span></div>
+  <div class="compare" role="table" aria-label="Comparison of the 7 chatbot systems">
+    <div class="compare-row head" role="row"><span role="columnheader">System</span><span role="columnheader">Best For</span><span role="columnheader">Primary Channel</span></div>
+    <div class="compare-row" role="row"><b role="cell">01 · Front Desk &amp; Booking Bot</b><span role="cell">Clinics, salons, restaurants</span><span role="cell">WhatsApp + Website</span></div>
+    <div class="compare-row" role="row"><b role="cell">02 · E-Commerce Sales Assistant</b><span role="cell">Shopify / WooCommerce stores</span><span role="cell">Website + WhatsApp</span></div>
+    <div class="compare-row" role="row"><b role="cell">03 · Clinic Patient Assistant</b><span role="cell">Dental &amp; medical practices</span><span role="cell">Website + WhatsApp</span></div>
+    <div class="compare-row" role="row"><b role="cell">04 · Real Estate Qualifier</b><span role="cell">Agencies &amp; developers</span><span role="cell">Website + WhatsApp</span></div>
+    <div class="compare-row" role="row"><b role="cell">05 · Hotel Concierge</b><span role="cell">Hotels &amp; resorts</span><span role="cell">Website + WhatsApp</span></div>
+    <div class="compare-row" role="row"><b role="cell">06 · SaaS Support Agent</b><span role="cell">Software &amp; digital products</span><span role="cell">In-app / Website</span></div>
+    <div class="compare-row" role="row"><b role="cell">07 · Finance &amp; Lead Advisor</b><span role="cell">Agencies, advisors, B2B</span><span role="cell">Website + WhatsApp</span></div>
   </div>
   <p style="color:var(--ink2);font-size:14px">Shared foundation for every build: n8n orchestration, an AI conversation layer, human handover, conversation logging, and a simple sheet/CRM dashboard the owner can actually read.</p>
 </div></section>
@@ -563,29 +569,30 @@ section[id],article[id]{scroll-margin-top:88px}
 <section class="section" id="how" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
   <div class="sec-head"><div><span class="mono" style="color:#0F766E">Under the Hood</span><h2>How every bot is built — n8n architecture</h2></div></div>
   <div class="arch">
-    <div class="arch-step"><span class="arch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.6 13.4h6.2L9.7 21.5l8.7-11.4h-6.3L13 2.5Z"/></svg></span><b>1. Trigger</b><p>WhatsApp, website widget or Instagram DM starts the workflow.</p></div>
+    <div class="arch-step"><span class="arch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.6 13.4h6.2L9.7 21.5l8.7-11.4h-6.3L13 2.5Z"/></svg></span><b>1. Trigger</b><p>WhatsApp or a website widget starts the workflow.</p></div>
     <div class="arch-step"><span class="arch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 13.9 9.1l5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.5 11l5.6-1.9L12 3.5Z"/><path d="M18.6 15.4l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/></svg></span><b>2. AI Brain</b><p>The AI understands intent, remembers context, and replies in your brand voice.</p></div>
     <div class="arch-step"><span class="arch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5.5" r="2.3"/><circle cx="6" cy="18.5" r="2.3"/><circle cx="18" cy="8" r="2.3"/><path d="M6 7.8v8.4M18 10.3c0 4.6-5.6 3.8-9.3 5.4"/></svg></span><b>3. Logic &amp; Tools</b><p>n8n branches: check calendar, search catalogue, score the lead, verify data.</p></div>
     <div class="arch-step"><span class="arch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.4 12.3 2.5 2.5 4.7-5.1"/></svg></span><b>4. Action</b><p>Booking created, order linked, ticket opened, CRM updated — automatically.</p></div>
     <div class="arch-step"><span class="arch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h12.5M13.8 4.2 17.6 8l-3.8 3.8"/><path d="M20 16H7.5M10.2 12.2 6.4 16l3.8 3.8"/></svg></span><b>5. Human Handover</b><p>Complex or sensitive cases pass to your team with a full summary.</p></div>
   </div>
   <div style="display:grid;gap:12px;margin-top:16px" class="arch-notes">
-    <div style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px"><b>What you receive on delivery</b><p style="margin:6px 0 0;color:var(--ink2);font-size:14px">Complete n8n workflow (exportable JSON), connected accounts setup, conversation scripts &amp; brand-voice tuning, testing report with 50+ test conversations, and a short Loom-style handover guide so your team can edit answers without a developer.</p></div>
+    <div style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px"><b>What you receive on delivery</b><p style="margin:6px 0 0;color:var(--ink2);font-size:14px">Complete n8n workflow (exportable JSON), connected accounts setup, conversation scripts &amp; brand-voice tuning, testing report with 50+ test conversations, and a short recorded handover video so your team can edit answers without a developer.</p></div>
   </div>
 </div></section>
 
 <section class="section" id="packages"><div class="wrap">
-  <div class="sec-head"><div><span class="mono" style="color:#0F766E">Engagement</span><h2>Packages</h2></div><p style="color:var(--ink2);margin:0">Transparent, fixed-scope packages — the same structure as our Fiverr offering.</p></div>
+  <div class="sec-head"><div><span class="mono" style="color:#0F766E">Engagement</span><h2>Packages</h2></div><p style="color:var(--ink2);margin:0">Transparent, fixed-scope packages — the same structure as our Fiverr offering (profile: andyjeffon).</p></div>
   <div class="pricing">
     <div class="price-card"><h3>Basic</h3><div class="price">$40</div><p style="color:var(--ink2);font-size:14px">For a single, focused use case.</p><ul><li>1 chatbot (WhatsApp OR website)</li><li>Up to 15 intents / FAQs</li><li>Google Sheets logging</li><li>2-day delivery</li><li>1 revision</li></ul><a class="order-btn" href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener">Order Basic on Fiverr →</a></div>
-    <div class="price-card featured"><span class="mono" style="color:#0F766E">Most Chosen</span><h3 style="margin-top:6px">Standard</h3><div class="price">$120</div><p style="color:var(--ink2);font-size:14px">The complete booking / sales system.</p><ul><li>WhatsApp + website bot</li><li>Calendar booking &amp; reminders</li><li>CRM / Sheets sync</li><li>Human handover</li><li>4-day delivery · 2 revisions</li></ul><a class="order-btn" href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener">Order Standard on Fiverr →</a></div>
+    <div class="price-card featured"><span class="mono" style="color:#0F766E">Best Value</span><h3 style="margin-top:6px">Standard</h3><div class="price">$120</div><p style="color:var(--ink2);font-size:14px">The complete booking / sales system.</p><ul><li>WhatsApp + website bot</li><li>Calendar booking &amp; reminders</li><li>CRM / Sheets sync</li><li>Human handover</li><li>4-day delivery · 2 revisions</li></ul><a class="order-btn" href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener">Order Standard on Fiverr →</a></div>
     <div class="price-card"><h3>Premium</h3><div class="price">$240</div><p style="color:var(--ink2);font-size:14px">Full automation suite for scale.</p><ul><li>Everything in Standard</li><li>Payments / catalogue / RAG docs</li><li>Multi-language support</li><li>Follow-up sequences</li><li>7-day delivery · Priority support</li></ul><a class="order-btn" href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener">Order Premium on Fiverr →</a></div>
   </div>
 
-  <div class="cta-box" style="margin-top:28px"><div><span class="mono" style="color:#5EEAD4">Ready when you are</span><h2 style="margin-top:8px">Tell us your industry — we'll map the exact bot for it in a free discovery call.</h2><p style="color:#CBD5E1;margin:8px 0 0">No generic demo. You get a workflow map for your business, with honest scope and timeline before you pay anything.</p></div><div style="display:flex;flex-direction:column;gap:10px"><a href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener" style="background:#fff;color:#0F1A2E;text-align:center;padding:14px;border-radius:100px;font-weight:800;text-decoration:none">Start Your Project on Fiverr →</a><a href="#portfolio" style="border:1px solid #475569;color:#fff;text-align:center;padding:14px;border-radius:100px;font-weight:700;text-decoration:none">Browse All 7 Systems</a></div></div>
+  <div class="cta-box" style="margin-top:28px"><div><span class="mono" style="color:#5EEAD4">Ready when you are</span><h2 style="margin-top:8px">Tell us your industry — we'll map the exact bot for it in a free project scoping.</h2><p style="color:#CBD5E1;margin:8px 0 0">No generic demo. You get a workflow map for your business, with honest scope and timeline before you pay anything.</p></div><div style="display:flex;flex-direction:column;gap:10px"><a href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener" style="background:#fff;color:#0F1A2E;text-align:center;padding:14px;border-radius:100px;font-weight:800;text-decoration:none">Start Your Project on Fiverr →</a><a href="#portfolio" style="border:1px solid #475569;color:#fff;text-align:center;padding:14px;border-radius:100px;font-weight:700;text-decoration:none">Browse All 7 Systems</a></div></div>
 </div></section>
+</main>
 
-<footer><div class="wrap">Beacon Automation — n8n AI Chatbot Systems for WhatsApp &amp; Web<br><span style="font-size:13px">All 7 chatbots linked from this page are live, working bots built on n8n — use any “Try the live chatbot” button to talk to the real bot. The chat cards on this page are visual previews only. Metrics shown are design targets & capabilities, not measured client results.</span></div></footer>
+<footer><div class="wrap">Beacon Automation — n8n AI Chatbot Systems for WhatsApp &amp; Web<br><span style="font-size:13px">All 7 chatbots linked from this page are live, working bots built on n8n — use any “Try the live chatbot” button to talk to the real bot. The chat cards on this page are visual previews only. Metrics shown are design targets & capabilities, not measured client results.</span><br><span style="font-size:13px">Live demos run on our n8n trial instance — please review before the trial ends ~21 Dec 2026.</span><br><nav style="margin-top:14px;font-size:13px" aria-label="Footer"><a href="#portfolio">Portfolio</a> · <a href="#compare">Compare</a> · <a href="#how">How It Works</a> · <a href="#packages">Packages</a> · <a href="https://www.fiverr.com/andy_jeffon/build-n8n-ai-chatbot-for-whatsapp-and-website-with-booking" target="_blank" rel="noopener">Fiverr: andyjeffon</a></nav></div></footer>
 
 
 
