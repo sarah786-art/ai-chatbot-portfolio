@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://beaconfrontdeskteam.app.n8n.cloud" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
 <style>
 :root{
   --bg:#F7F5F0; --bg2:#FFFFFF; --ink:#0F1A2E; --ink2:#475569; --line:#E6E1D8;
@@ -409,6 +410,16 @@ mountEl.style.setProperty('--chat--message--bot--color', t.bubbleColor);
 mountEl.style.setProperty('--chat--message--user--background', t.accent);
 mountEl.style.setProperty('--chat--message--user--color', t.btnColor);
 mountEl.style.setProperty('--chat--toggle--background', t.accent);
+mountEl.style.setProperty('--chat--input--send--button--background', t.accent);
+mountEl.style.setProperty('--chat--input--send--button--background-hover', t.accent);
+mountEl.style.setProperty('--chat--input--send--button--color', t.btnColor);
+mountEl.style.setProperty('--chat--input--send--button--color-hover', t.btnColor);
+mountEl.style.setProperty('--chat--footer--background', t.panelBg);
+mountEl.style.setProperty('--chat--footer--color', t.ink);
+mountEl.style.setProperty('--chat--body--background', t.panelBg);
+mountEl.style.setProperty('--chat--input--background', t.bubbleBg);
+mountEl.style.setProperty('--chat--input--text-color', t.bubbleColor);
+mountEl.style.setProperty('--chat--color-typing', t.accent);
 import('https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js').then(function(mod){
   mountEl.innerHTML = '';
   mod.createChat({
